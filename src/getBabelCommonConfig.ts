@@ -23,7 +23,7 @@ function getBabelCommonConfig(modules?: boolean, options: BabelConfigOptions = {
       {
         useESModules: modules === false,
         version:
-          fs.readJSONSync(`${process.cwd()}/package.json`).dependencies['@babel/runtime'] ||
+          fs.readJSONSync(`${process.cwd()}/package.json`).dependencies?.['@babel/runtime'] ||
           '^7.10.4',
       },
     ],
